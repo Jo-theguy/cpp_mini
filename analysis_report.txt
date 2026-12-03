@@ -1,0 +1,34 @@
+LOG ANALYSIS SUMMARY
+====================
+Total requests     : 294
+Successful / Failed: 286 / 8
+Total data moved   : 5240672 bytes
+Average per request: 17825 bytes
+Largest transfer   : 5000000 bytes
+Earliest / latest  : 2026-11-10 10:00:00  /  2026-11-10 10:29:59
+
+Protocol breakdown:
+  TCP      294  (100.0%)
+
+Top 5 source IPs:
+  10.0.0.99             60
+  192.168.1.14          29
+  172.16.0.66           25
+  192.168.1.17          24
+  192.168.1.16          23
+
+Top 5 destination IPs:
+  10.0.0.8             293
+  203.0.113.5            1
+
+Top 5 destination ports:
+  80                   111
+  443                   56
+  53                    54
+  22                    49
+  2                      1
+
+Requests per hour:
+  2026-11-10 10:00  294
+Busiest hour: 2026-11-10 10:00 (294 requests)
+

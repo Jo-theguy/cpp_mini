@@ -1,0 +1,11 @@
+ANOMALY REPORT
+==============
+Entries analysed : 294
+Anomalies found  : 4
+
+Sev Type                Source            Details
+--------------------------------------------------------------------------------
+3   LARGE_TRANSFER      192.168.1.14      5000000 bytes to 203.0.113.5:443 at 2026-11-10 10:28:00 (17 std-devs above mean)
+2   HIGH_FREQUENCY      10.0.0.99         60 requests during minute 2026-11-10 10:15 (limit 30)
+2   PORT_SCAN           172.16.0.66       contacted 25 distinct ports (limit 15)
+2   REPEATED_FAILURES   192.168.1.77      8 failed attempts (limit 5)
